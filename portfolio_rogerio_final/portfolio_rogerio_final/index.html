@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rogério Maia • Portfólio</title>
+
+  <!-- SEO básico -->
+  <meta name="description" content="Portfólio de Rogério Maia Lana Moreira — Desenvolvimento de Sistemas, projetos e habilidades." />
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <link rel="icon" href="./assets/avatar.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonte moderna (sem depender de frameworks) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Fundo decorativo -->
+  <div class="bg">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="grid"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#inicio" aria-label="Ir para o início">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">Rogério Maia</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <button id="btnMenu" class="iconbtn nav__toggle" aria-expanded="false" aria-controls="navLinks">
+          <span class="sr">Abrir menu</span>
+          <!-- ícone hambúrguer -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <div id="navLinks" class="nav__links">
+          <a href="#projetos">Projetos</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#formacao">Formação</a>
+          <a href="#contato">Contato</a>
+        </div>
+
+        <button id="btnTheme" class="iconbtn" aria-label="Alternar tema">
+          <span class="sr">Alternar tema</span>
+          <svg id="iconTheme" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 1 0 9.79 9.79Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="badge">
+            <span class="badge__ping" aria-hidden="true"></span>
+            <span>Desenvolvimento de Sistemas • TI</span>
+          </div>
+
+          <h1 class="hero__title">
+            Eu sou <span class="grad">Rogério Maia</span> —
+            construo soluções funcionais e eficientes com foco em aprendizado prático.
+          </h1>
+
+          <p class="hero__lead">
+            Tenho interesse por integração de componentes (front-end, back-end e banco de dados),
+            e sigo evoluindo por meio de projetos reais e curiosidade constante.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn primary" href="#projetos">Ver projetos</a>
+            <a class="btn ghost" href="#contato">Falar comigo</a>
+          </div>
+
+          <div class="hero__stats" role="list" aria-label="Destaques">
+            <div class="stat" role="listitem">
+              <div class="stat__num" data-counter="2">0</div>
+              <div class="stat__label">Projetos em destaque</div>
+            </div>
+            <div class="stat" role="listitem">
+              <div class="stat__num" data-counter="5">0</div>
+              <div class="stat__label">Hard skills principais</div>
+            </div>
+            <div class="stat" role="listitem">
+              <div class="stat__num" data-counter="7">0</div>
+              <div class="stat__label">Ferramentas do dia a dia</div>
+            </div>
+          </div>
+
+          <div class="hero__social">
+            <a class="chip" href="#" id="linkGitHub" target="_blank" rel="noreferrer" aria-label="Abrir GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 19c-4 1.5-4-2.5-5-3m10 6v-3.87c0-1.1.1-1.7-.5-2.33 1.8-.2 3.7-.9 3.7-4a3.1 3.1 0 0 0-.9-2.2 2.9 2.9 0 0 0-.1-2.2s-.8-.2-2.2.9a7.6 7.6 0 0 0-4 0c-1.4-1.1-2.2-.9-2.2-.9a2.9 2.9 0 0 0-.1 2.2A3.1 3.1 0 0 0 6 11.8c0 3.1 1.9 3.8 3.7 4-.4.4-.5 1-.5 2v4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a class="chip" href="#" id="linkLinkedIn" target="_blank" rel="noreferrer" aria-label="Abrir LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7H10V9h4v2a4 4 0 0 1 2-3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 9h4v12H2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M4 4a2 2 0 1 0 0 .01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+</div>
+        </div>
+
+        <aside class="hero__card" aria-label="Cartão de perfil">
+          <div class="profile">
+            <img class="profile__avatar" src="./assets/avatar.svg" alt="Avatar estilizado de Rogério Maia" />
+            <div class="profile__meta">
+              <div class="profile__name">Rogério Maia Lana Moreira</div>
+              <div class="profile__role">TI • Desenvolvimento de Sistemas</div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="quick">
+            <div class="quick__row">
+              <span class="tag">HTML • CSS • Bootstrap</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="quick__row">
+              <span class="tag">Python</span>
+              <span class="tag">Java (POO)</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="note">
+            <p>
+              “Sou movido pela curiosidade e pela evolução constante. A prática é o caminho.”
+            </p>
+          </div>
+
+          <div class="hero__cardcta">
+            <a class="btn small primary" href="#contato">Contate-me agora</a>
+            <a class="btn small ghost" href="#sobre">Conhecer mais</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Projetos</h2>
+            <p class="muted">Destaques do que já construí e estou evoluindo.</p>
+          </div>
+
+          <div class="controls">
+            <div class="input">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <input id="searchProjects" type="search" placeholder="Buscar projeto…" autocomplete="off" />
+            </div>
+
+            <select id="filterProjects" class="select" aria-label="Filtrar projetos">
+              <option value="all">Todos</option>
+              <option value="web">Web</option>
+              <option value="game">Jogo</option>
+              <option value="backend">Back-end</option>
+              <option value="db">Banco de dados</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="gridcards" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Habilidades</h2>
+            <p class="muted">Hard skills, soft skills e ferramentas que uso no dia a dia.</p>
+          </div>
+        </div>
+
+        <div class="twocol">
+          <div class="card">
+            <h3>Hard Skills</h3>
+            <div class="pills" id="hardSkills"></div>
+          </div>
+
+          <div class="card">
+            <h3>Soft Skills</h3>
+            <div class="pills" id="softSkills"></div>
+          </div>
+        </div>
+
+        <div class="card mt">
+          <h3>Ferramentas</h3>
+          <div class="pills" id="tools"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Sobre mim</h2>
+            <p class="muted">Um resumo do meu perfil e do que me motiva na tecnologia.</p>
+          </div>
+        </div>
+
+        <div class="card prose">
+          <p>
+            Meu nome é <strong>Rogério Maia Lana Moreira</strong> e atuo na área de Tecnologia da Informação, com foco em
+            <strong>desenvolvimento de sistemas</strong>. Tenho grande interesse por aprendizado prático, explorando diferentes
+            linguagens, desenvolvendo projetos e compreendendo como cada componente de um sistema se integra para criar soluções
+            funcionais e eficientes.
+          </p>
+          <p>
+            Sou movido pela <strong>curiosidade</strong> e pela busca constante por evolução, acreditando que a prática é essencial
+            para um crescimento sólido. Minha maior motivação é a certeza de que, por meio da tecnologia, posso me tornar um
+            profissional de destaque e <strong>impactar positivamente</strong> a vida das pessoas ao meu redor.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Formação</h2>
+            <p class="muted">Meu caminho de estudo e desenvolvimento.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="tlitem">
+            <div class="tldot" aria-hidden="true"></div>
+            <div class="tlcontent card">
+              <div class="tltitle">Curso Técnico em Desenvolvimento de Sistemas — SENAI</div>
+              <div class="muted">Em andamento</div>
+              <p>Foco em programação, banco de dados, engenharia de software e projetos práticos.</p>
+            </div>
+          </div>
+
+          <div class="tlitem">
+            <div class="tldot" aria-hidden="true"></div>
+            <div class="tlcontent card">
+              <div class="tltitle">Ensino Médio</div>
+              <div class="muted">Concluído</div>
+              <p>Base educacional completa e foco atual na área de tecnologia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Contato</h2>
+            <p class="muted">Quer conversar sobre uma oportunidade ou projeto? Me chame.</p>
+          </div>
+        </div>
+
+        <div class="twocol">
+          <div class="card">
+            <h3>Vamos falar</h3>
+            <p class="muted">
+              Clique no botão para abrir seu e-mail já com assunto e mensagem preenchidos.
+              Você pode editar antes de enviar.
+            </p>
+
+            <!-- IMPORTANT: mailto conforme exigido -->
+            <a
+              id="mailtoBtn"
+              href="mailto:seu-email@exemplo.com?subject=Oportunidade&body=Olá! Vi seu portfólio e..."
+              class="btn primary btn-contato"
+            >
+              Contate-me agora
+            </a>
+
+            <div class="mini mt">
+              <div class="mini__row">
+                <span class="muted">GitHub:</span>
+                <a id="ghText" href="#" target="_blank" rel="noreferrer">configurar</a>
+              </div>
+              <div class="mini__row">
+                <span class="muted">LinkedIn:</span>
+                <a id="liText" href="#" target="_blank" rel="noreferrer">configurar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Mensagem rápida</h3>
+            <form id="quickForm" class="form" autocomplete="on">
+              <label>
+                <span>Seu nome</span>
+                <input name="nome" required placeholder="Ex.: Ana Souza" />
+              </label>
+              <label>
+                <span>Seu e-mail</span>
+                <input name="email" type="email" required placeholder="Ex.: ana@email.com" />
+              </label>
+              <label>
+                <span>Mensagem</span>
+                <textarea name="mensagem" rows="5" required placeholder="Conte em 2 linhas o que você precisa 🙂"></textarea>
+              </label>
+              <button class="btn ghost" type="submit">Gerar e-mail pronto</button>
+              <p class="muted tiny" id="formHint">Isso abre seu app de e-mail com tudo preenchido (sem enviar automaticamente).</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="muted">© <span id="year"></span> Rogério Maia • Portfólio</div>
+        <a class="muted" href="#inicio">Voltar ao topo ↑</a>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
